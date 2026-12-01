@@ -39,9 +39,9 @@ Osoba, która wyrusza w celu zdobywania wiedzy, jest traktowana jak ktoś, kto w
 
 Ta wielka nagroda jest związana ze szczerością intencji wobec Allaha Wszechmogącego oraz dążeniem do zdobywania pożytecznej wiedzy.
 
-## 2
-
 ## 
+
+## 2.
 
 ## Arabic:
 
