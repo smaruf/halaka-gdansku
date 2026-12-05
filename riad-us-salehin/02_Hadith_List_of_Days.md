@@ -44,6 +44,16 @@ Dates with a link have a hadith available; unlinked dates have no corresponding 
 | [23](07_Day23_Nov26_Hadith.md) | [24](07_Day24_Nov26_Hadith.md) | [25](07_Day25_Nov26_Hadith.md) | [26](07_Day26_Nov26_Hadith.md) | [27](07_Day27_Nov26_Hadith.md) | [28](07_Day28_Nov26_Hadith.md) | 29 |
 | 30 | | | | | | |
 
+### December 2026
+
+| Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
+| --- | --- | --- | --- | --- | --- | --- |
+| | [1](08_Day01_Dec26_Hadith.md) | [2](08_Day02_Dec26_Hadith.md) | 3 | [4](08_Day04_Dec26_Hadith.md) | 5 | 6 |
+| 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| 14 | 15 | 16 | 17 | 18 | 19 | 20 |
+| 21 | 22 | 23 | 24 | 25 | 26 | 27 |
+| 28 | 29 | 30 | 31 | | | |
+
 ## Lessons by Theme (العربية / English / Polski)
 
 | Theme | العربية | English | Polski |
