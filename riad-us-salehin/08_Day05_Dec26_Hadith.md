@@ -19,7 +19,9 @@
 
 ## Polski:
 > W przekazie od Anasa ibn Malika (niech Bóg będzie z niego zadowolony), który powiedział: Posłaniec Boga (niech Bóg błogosławi go i obdarzy pokojem) powiedział:
+> 
 > **„Jeśli jesteś w stanie spędzić swój poranek i swój wieczór bez jakiejkolwiek nieszczerości czy podstępu w sercu wobec kogokolwiek, to czyń tak.”**
+> 
 > — Zanotował Tirmizi (2678)
 
 ## 
