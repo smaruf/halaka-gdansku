@@ -12,7 +12,9 @@
 
 ## English:
 > On the authority of Anas ibn Malik (may Allah be pleased with him), who said: The Messenger of Allah (peace and blessings of Allah be upon him) said:
+> 
 > **"If you are able to spend your morning and your evening without any deceit in your heart towards anyone, then do so."**
+> 
 > — Recorded by Al-Tirmidhi (2678)
 
 ## Polski:
