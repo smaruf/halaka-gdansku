@@ -18,3 +18,52 @@ Polski
 W tym hadisie: Zawarta jest największa dobra nowina dla posłusznych z tej wspólnoty: wszyscy wejdą do Raju, z wyjątkiem tego, kto sprzeciwił się Allahowi i Jego Posłańcowi oraz podążył za swoimi żądzami i zachciankami. Allah Wszechmocny powiedział: „Zaś ten, kto się zbuntował i przedłożył życie tego świata, to przecież Piekło będzie jego schronieniem. A ten, kto bał się stanąć przed swoim Panem i powstrzymał duszę od pożądań, to przecież Raj będzie jego schronieniem” [An-Nazi'at: 37–41].
 
 ## 
+
+## 2. Arabic:
+> أفضل الناس
+
+قال رسول الله ﷺ:
+
+«أَفْضَلُ النَّاسِ كُلُّ مَخْمُومِ الْقَلْبِ صَدُوقِ اللِّسَانِ».
+
+قالوا: صَدُوقُ اللِّسَانِ نَعْرِفُهُ، فَمَا مَخْمُومُ الْقَلْبِ؟
+
+قال ﷺ:
+
+«التَّقِيُّ النَّقِيُّ، لَا إِثْمَ فِيهِ، وَلَا بَغْيَ، وَلَا غِلَّ، وَلَا حَسَدَ».
+
+[السلسلة الصحيحة: 948]
+##
+## English:
+The Best of People
+
+The Messenger of Allah ﷺ said:
+
+“The best of people are those whose hearts are pure and whose tongues are truthful.”
+
+They asked: “We know what it means to have a truthful tongue, but what does it mean to have a pure heart?”
+
+He ﷺ replied:
+
+“It is the heart of a person who is God-conscious and pure, containing no sin, no transgression, no malice, and no envy.”
+
+[Silsilat al-Ahadith as-Sahihah, 948]
+
+## Polski:
+Polski
+Najlepsi spośród ludzi
+
+Wysłannik Allaha ﷺ powiedział:
+
+„Najlepsi spośród ludzi to ci, których serca są czyste, a języki mówią prawdę”.
+
+Zapytano go: „Wiemy, co oznacza prawdomówny język, ale co oznacza czyste serce?”
+
+Odpowiedział ﷺ:
+
+„To serce człowieka bogobojnego i czystego, w którym nie ma grzechu, niesprawiedliwości, urazy ani zazdrości”.
+
+[Silsilat al-Ahadith as-Sahihah, 948]
+
+## 
+
