@@ -21,7 +21,7 @@ In another narration: "The one most versed in the Book of Allah should lead the 
 
 ## Polski:
 
-## **Za Abu Mas'uda 'Uqbę ibn 'Amra al-Badriego al-Ansariego (niech Allah będzie z niego zadowolony), który powiedział: Posłaniec Allaha ﷺ powiedział:**
+**Za Abu Mas'uda 'Uqbę ibn 'Amra al-Badriego al-Ansariego (niech Allah będzie z niego zadowolony), który powiedział: Posłaniec Allaha ﷺ powiedział:**
 
 „Modlitwie przewodzi ludziom ten, kto najlepiej zna Księgę Allaha. Jeśli są równi w recytacji, to ten, kto najlepiej zna Sunnę. Jeśli są równi w znajomości Sunny, to ten, kto wcześniej wykonał hidżrę. Jeśli są równi w hidżrze, to najstarszy wiekiem. Mężczyzna nie powinien przewodzić modlitwie innemu mężczyźnie w obrębie jego władzy, ani siadać w jego domu na jego honorowym miejscu, chyba że za jego zgodą."
 *(Przekazał Muslim)*
