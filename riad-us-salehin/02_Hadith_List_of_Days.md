@@ -41,17 +41,17 @@ Dates with a link have a hadith available; unlinked dates have no corresponding 
 | [2](07_Day02_Nov26_Hadith.md) | [3](07_Day03_Nov26_Hadith.md) | [4](07_Day04_Nov26_Hadith.md) | [5](07_Day05_Nov26_Hadith.md) | 6 | [7](07_Day07_Nov26_Hadith.md) | [8](07_Day08_Nov26_Hadith.md) |
 | [9](07_Day09_Nov26_Hadith.md) | 10 | 11 | [12](07_Day12_Nov26_Hagith.md) | [13](07_Day13_Nov26_Hadith.md) | [14](07_Day14_Nov26_Hadith.md) | [15](07_Day15_Nov26_Hadith.md) |
 | 16 | [17](07_Day17_Nov26_Hadith.md) | [18](07_Day18_Nov26_Hadith.md) | [19](07_Day19_Nov26_Hadith.md) | [20](07_Day20_Nov26_Hadith.md) | [21](07_Day21_Nov26_Hadith.md) | [22](07_Day22_Nov26_Hadith.md) |
-| [23](07_Day23_Nov26_Hadith.md) | [24](07_Day24_Nov26_Hadith.md) | [25](07_Day25_Nov26_Hadith.md) | [26](07_Day26_Nov26_Hadith.md) | [27](07_Day27_Nov26_Hadith.md) | [28](07_Day28_Nov26_Hadith.md) | 29 |
-| 30 | | | | | | |
+| [23](07_Day23_Nov26_Hadith.md) | [24](07_Day24_Nov26_Hadith.md) | [25](07_Day25_Nov26_Hadith.md) | [26](07_Day26_Nov26_Hadith.md) | [27](07_Day27_Nov26_Hadith.md) | [28](07_Day28_Nov26_Hadith.md) | [29](07_Day29_Nov26_Hadith.md) |
+| [30](07_Day30_Nov26_Hadith.md) | | | | | | |
 
 ### December 2026
 
 | Monday | Tuesday | Wednesday | Thursday | Friday | Saturday | Sunday |
 | --- | --- | --- | --- | --- | --- | --- |
-| | [1](08_Day01_Dec26_Hadith.md) | [2](08_Day02_Dec26_Hadith.md) | 3 | [4](08_Day04_Dec26_Hadith.md) | 5 | 6 |
-| 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-| 14 | 15 | 16 | 17 | 18 | 19 | 20 |
-| 21 | 22 | 23 | 24 | 25 | 26 | 27 |
+| | [1](08_Day01_Dec26_Hadith.md) | [2](08_Day02_Dec26_Hadith.md) | 3 | [4](08_Day04_Dec26_Hadith.md) | [5](08_Day05_Dec26_Hadith.md) | [6](08_Day06_Dec26_Hadith.md) |
+| [7](08_Day07_Dec26_Hadith.md) | [8](08_Day08_Dec26_Hadith.md) | [9](08_Day09_Dec26_Hadith.md) | [10](08_Day10_Dec26_Hadith.md) | 11 | [12](08_Day12_Dec36_Hadith.md) | 13 |
+| [14](08_Day14_Dec26_Hadith.md) | [15](08_Day15_Dec26_Hadith.md) | [16](08_Day16_Dec26_Hadith.md) | [17](08_Day17_Dec26_Hadith.md) | 18 | [19](08_Day19_Dec26_Hadith.md) | 20 |
+| [21](08_Day21_Dec26_Hadith.md) | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 | | | |
 
 ## Lessons by Theme (العربية / English / Polski)
@@ -69,7 +69,10 @@ Dates with a link have a hadith available; unlinked dates have no corresponding 
 | Hasten to good deeds & use time | المبادرة بالأعمال الصالحة واغتنام الصحة والفراغ والعمر | Hasten to good deeds; value health, free time and life before it ends | Spiesz się z dobrymi uczynkami; ceń zdrowie, wolny czas i życie, zanim się skończą |
 | Death & the Hereafter | لا يبقى مع الميت إلا عمله، والجنة والنار قريبتان | Only deeds remain after death; Paradise and the Fire are close | Po śmierci zostają tylko uczynki; Raj i Ogień są blisko |
 | Seeking Allah's nearness | القرب من الله بالعبادة والسجود وقيام الليل | Draw near to Allah through worship, prostration and night prayer | Zbliżaj się do Allaha przez cześć, pokłony i modlitwę nocną |
-| Prayer, wudu & purification | الصلوات والوضوء والجمعة تكفّر الذنوب | Prayers, wudu and Friday prayer expiate sins | Modlitwy, wudu i piątek zmazują grzechy |
-| Supplications & dhikr | الدعاء والذكر عند النوم والخروج وطلب الهدى والنور | Make dhikr and supplication, e.g. before sleep, when leaving home; ask for guidance and light | Czyń dhikr i dua, np. przed snem i przy wyjściu; proś o przewodnictwo i światło |
+| Prayer, wudu & purification | الصلوات والوضوء والجمعة تكفّر الذنوب، وفضل سنة الفجر والوتر والإنصات للخطبة | Prayers, wudu and Friday prayer expiate sins; value the Fajr sunnah, Witr and listening to the sermon | Modlitwy, wudu i modlitwa piątkowa zmazują grzechy; ceń sunnę przed fadżrem, witr i słuchanie kazania |
+| Supplications & dhikr | الدعاء والذكر عند النوم والخروج وطلب الهدى والنور والاستعاذة من الهم والدين | Make dhikr and supplication before sleep and when leaving home; seek guidance, light and refuge from anxiety and debt | Czyń dhikr i dua przed snem i przy wyjściu; proś o przewodnictwo, światło i ochronę przed troską i długami |
 | Benefiting people & creation | إماطة الأذى والرفق بالمخلوقات وارتياد المساجد | Remove harm from the road, be kind to all creatures, frequent the mosque | Usuwaj przeszkody z drogi, bądź dobry dla stworzeń, odwiedzaj meczet |
-| Moderation & steadfastness | الاستقامة والاعتدال، والعمل وحده لا ينجي بلا رحمة الله | Be steadfast and moderate; deeds alone do not save without Allah's mercy | Bądź stały i umiarkowany; same uczynki nie zbawiają bez miłosierdzia Allaha |
+| Moderation & steadfastness | الاستقامة والاعتدال والمحافظة على العبادة وقضاء ما فات منها، والعمل وحده لا ينجي بلا رحمة الله | Be steadfast and moderate; maintain regular worship and make up what is missed. Deeds alone do not save without Allah's mercy | Bądź stały i umiarkowany; regularnie oddawaj cześć Allahowi i nadrabiaj to, co opuściłeś. Same uczynki nie zbawiają bez miłosierdzia Allaha |
+| Following and loving the Prophet | محبة النبي ﷺ واتباع سنته وترك ما ليس من الدين | Love the Prophet ﷺ, follow his Sunnah and reject what is not part of the religion | Kochaj Proroka ﷺ, podążaj za jego sunną i odrzucaj to, co nie należy do religii |
+| Sharing knowledge & guidance | نقل العلم بأمانة والدعوة إلى الهدى والحذر من الدعوة إلى الضلال | Convey knowledge faithfully, call to guidance and beware of leading others astray | Przekazuj wiedzę wiernie, wzywaj do właściwej drogi i wystrzegaj się sprowadzania innych na manowce |
+| Purity of heart | سلامة القلب من الغش والحسد والبغضاء | Keep the heart free of deceit, envy and malice | Zachowuj serce wolne od podstępu, zazdrości i zawiści |
