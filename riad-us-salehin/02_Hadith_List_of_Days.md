@@ -50,7 +50,7 @@ Dates with a link have a hadith available; unlinked dates have no corresponding 
 | --- | --- | --- | --- | --- | --- | --- |
 | | [1](08_Day01_Dec26_Hadith.md) | [2](08_Day02_Dec26_Hadith.md) | 3 | [4](08_Day04_Dec26_Hadith.md) | [5](08_Day05_Dec26_Hadith.md) | [6](08_Day06_Dec26_Hadith.md) |
 | [7](08_Day07_Dec26_Hadith.md) | [8](08_Day08_Dec26_Hadith.md) | [9](08_Day09_Dec26_Hadith.md) | [10](08_Day10_Dec26_Hadith.md) | 11 | [12](08_Day12_Dec36_Hadith.md) | 13 |
-| [14](08_Day14_Dec26_Hadith.md) | [15](08_Day15_Dec26_Hadith.md) | [16](08_Day16_Dec26_Hadith.md) | [17](08_Day17_Dec26_Hadith.md) | 18 | [19](08_Day19_Dec26_Hadith.md) | 20 |
+| [14](08_Day14_Dec26_Hadith.md) | [15](08_Day15_Dec26_Hadith.md) | [16](08_Day16_Dec26_Hadith.md) | [17](08_Day17_Dec26_Hadith.md) | 18 | [19](08_Day19_Dec26_Hadith.md) | [20](08_Day20_Dec26_Hadith.md) |
 | [21](08_Day21_Dec26_Hadith.md) | 22 | 23 | 24 | 25 | 26 | 27 |
 | 28 | 29 | 30 | 31 | | | |
 
